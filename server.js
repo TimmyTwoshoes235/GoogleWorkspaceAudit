@@ -1523,7 +1523,7 @@ Start with Phase 0 now!
     // MSP OPERATIONS
     if (toolName === 'check_shared_drives') {
       try {
-        const drive = getDriveClient(['https://www.googleapis.com/auth/drive.readonly']);
+        const drive = getDriveClient(['https://www.googleapis.com/auth/drive.metadata.readonly']);
 
         const sharedDrives = await fetchAllSharedDrives(drive);
         const drivesWithExternal = [];
